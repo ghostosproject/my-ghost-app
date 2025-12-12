@@ -33,7 +33,7 @@ func (m GhostAppModel) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 
 func (m GhostAppModel) View() string {
 	//return m.list.View()
-	return "This is the Ghost App Model"
+	return "This is the Tech Group Model"
 }
 
 func MakeApp(width, height int) (model.GhostApp, error) {
